@@ -1,0 +1,25 @@
+CHANGELOG.md
+  s_d8102faba5da09::t_94df1be5bd822f 8-10,12
+  s_d8102faba5da09::t_b17eeec54ff1ad 11
+install.sh
+  s_d8102faba5da09::t_9a246dbe81c02f 66,68,83-85
+  s_d8102faba5da09::t_b344d82bff7e61 86
+VERSION
+  s_d8102faba5da09::t_0b6d39cc5c3828 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "77befce998674609758089b96a8d4e64d1065e7e",
+  "prompts": {},
+  "sessions": {
+    "s_d8102faba5da09": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dd051061-3ba2-41b0-8073-75961c80bcc0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
