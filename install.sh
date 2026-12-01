@@ -63,9 +63,9 @@ resolve_version() {
   # Authenticate when GH_TOKEN is set — unauthenticated calls are limited to 60 req/h per IP.
   api_url="https://api.github.com/repos/${OWNER}/${REPO}/releases/latest"
   if [ -n "${GH_TOKEN:-}" ]; then
-    response=$(curl -sSL -H "Authorization: Bearer ${GH_TOKEN}" "$api_url")
+    response=$(curl -sSL --retry 3 -H "Authorization: Bearer ${GH_TOKEN}" "$api_url")
   else
-    response=$(curl -sSL "$api_url")
+    response=$(curl -sSL --retry 3 "$api_url")
   fi
   tag=$(echo "$response" | grep '"tag_name"' | head -1 | sed 's/.*"tag_name": *"//;s/".*//')
   if [ -z "$tag" ]; then
@@ -80,7 +80,7 @@ resolve_version() {
 
 download() {
   if command -v curl >/dev/null 2>&1; then
-    curl -fsSL -o "$1" "$2"
+    curl -fsSL --retry 3 --retry-delay 2 --retry-all-errors -o "$1" "$2"
   elif command -v wget >/dev/null 2>&1; then
     wget -qO "$1" "$2"
   else
