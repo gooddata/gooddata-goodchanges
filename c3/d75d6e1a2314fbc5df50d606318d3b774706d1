@@ -1,9 +1,9 @@
 CHANGELOG.md
-  s_d8102faba5da09::t_94df1be5bd822f 8-12
+  s_d8102faba5da09::t_94df1be5bd822f 8-12,8-10,12
 VERSION
   s_d8102faba5da09::t_0b6d39cc5c3828 1
 install.sh
-  s_d8102faba5da09::t_9a246dbe81c02f 66,68,83-86
+  s_d8102faba5da09::t_9a246dbe81c02f 66,68,83-86,83-85
 ---
 {
   "schema_version": "authorship/3.0.0",
