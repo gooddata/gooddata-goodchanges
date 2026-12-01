@@ -1,0 +1,19 @@
+CHANGELOG.md
+  s_8871e1f7bb63bb::t_5120e33373a248 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ebea381d8c50bd53e6dd404c2831e8d13bc07966",
+  "prompts": {},
+  "sessions": {
+    "s_8871e1f7bb63bb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f0934775-3cf4-403e-8c77-c1fa2298a209",
+        "model": "unknown"
+      },
+      "human_author": "unknown"
+    }
+  }
+}
