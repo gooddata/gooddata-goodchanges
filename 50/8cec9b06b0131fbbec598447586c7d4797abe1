@@ -1,14 +1,14 @@
 CHANGELOG.md
   s_d8102faba5da09::t_94df1be5bd822f 8-12
-VERSION
-  s_d8102faba5da09::t_0b6d39cc5c3828 1
 install.sh
   s_d8102faba5da09::t_9a246dbe81c02f 66,68,83-86
+VERSION
+  s_d8102faba5da09::t_0b6d39cc5c3828 1
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "c3d75d6e1a2314fbc5df50d606318d3b774706d1",
+  "base_commit_sha": "508cec9b06b0131fbbec598447586c7d4797abe1",
   "prompts": {},
   "sessions": {
     "s_d8102faba5da09": {
